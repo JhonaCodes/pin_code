@@ -36,7 +36,7 @@ Add this to your package's `pubspec.yaml` file:
 
 ```yaml
 dependencies:
-  pin_code: ^1.2.0
+  pin_code: ^1.3.0
 ```
 
 Then, run `flutter pub get` and import it in your Dart code:

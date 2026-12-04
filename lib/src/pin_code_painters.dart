@@ -1,6 +1,6 @@
 //region 2. HELPER WIDGETS & PAINTERS
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A [CustomPainter] that draws a vertical line to simulate a cursor.
 class PinCodePainter extends CustomPainter {

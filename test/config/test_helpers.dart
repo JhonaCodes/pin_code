@@ -1,10 +1,10 @@
 // test/config/test_helpers.dart
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 // Exportamos los paquetes comunes para no tener que importarlos en cada archivo de test.
-export 'package:flutter/material.dart';
+export 'package:material_ui/material_ui.dart';
 export 'package:flutter_test/flutter_test.dart';
 export 'package:pin_code/pin_code.dart';
 

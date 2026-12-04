@@ -1,6 +1,6 @@
 //region 1. CONFIGURATION CLASSES & ENUMS
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Defines the shape of each PIN code field.
 enum PinCodeFieldShape { box, underline, circle }

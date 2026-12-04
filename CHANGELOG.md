@@ -1,3 +1,10 @@
+### 1.3.0
+
+#### Changed
+- **Flutter 3.50**: Replaced the deprecated `package:flutter/material.dart` imports with `package:material_ui/material_ui.dart`, now a direct dependency.
+- **SDK floor**: Requires Dart `^3.14.0` and Flutter `>=3.50.0`. Older toolchains keep resolving 1.2.0.
+- **Tooling**: `flutter_lints ^6.0.0`; applied `dart fix`. Goldens regenerated for the Flutter 3.50 renderer (anti-aliasing differences only).
+
 ### 1.2.0
 
 #### Fixed
